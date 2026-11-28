@@ -1,0 +1,63 @@
+[tool.pytest.ini_options]
+testpaths = [
+    "common/python",
+    "kinematics/transforms_2d/python",
+    "kinematics/forward_kinematics_2dof/python",
+    "kinematics/inverse_kinematics_2dof/python",
+    "kinematics/dh_parameters/python",
+    "kinematics/jacobian_ik_6dof/python",
+    "control/pid/python",
+    "path_planning/dijkstra/python",
+    "path_planning/astar/python",
+    "path_planning/rrt/python",
+    "path_planning/rrt_star/python",
+    "path_planning/dynamic_window_approach/python",
+    "localization/kalman_filter_1d/python",
+    "localization/kalman_filter_2d/python",
+    "localization/extended_kalman_filter/python",
+    "localization/particle_filter/python",
+    "path_tracking/pure_pursuit/python",
+    "path_tracking/stanley/python",
+    "slam/ekf_slam/python",
+    "benchmarks",
+    "bindings",
+    "hardware_demos/imu_kalman_stm32_esp32/python",
+    "hardware_demos/pid_motor_encoder/python",
+    "hardware_demos/odometry_pure_pursuit_2wd/python",
+]
+pythonpath = [
+    ".",
+    "common/python",
+    "kinematics/transforms_2d/python",
+    "kinematics/forward_kinematics_2dof/python",
+    "kinematics/inverse_kinematics_2dof/python",
+    "kinematics/dh_parameters/python",
+    "kinematics/jacobian_ik_6dof/python",
+    "control/pid/python",
+    "path_planning/dijkstra/python",
+    "path_planning/astar/python",
+    "path_planning/rrt/python",
+    "path_planning/rrt_star/python",
+    "path_planning/dynamic_window_approach/python",
+    "localization/kalman_filter_1d/python",
+    "localization/kalman_filter_2d/python",
+    "localization/extended_kalman_filter/python",
+    "localization/particle_filter/python",
+    "path_tracking/pure_pursuit/python",
+    "path_tracking/stanley/python",
+    "slam/ekf_slam/python",
+    "benchmarks",
+    "bindings",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py310", "py311", "py312"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
